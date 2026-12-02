@@ -1,0 +1,18 @@
+[project]
+name = "odinsam-group-control"
+description = "ComfyUI group bypass panel: one KIT toggle row per canvas group, no inputs or outputs."
+version = "0.1.0"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = []
+classifiers = [
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Repository = "https://github.com/odinGitGmail/ComfyUI-Odinsam-GroupControl"
+
+[tool.comfy]
+PublisherId = "odinsam-cn"
+DisplayName = "OdinSam GroupControl"
+includes = []
